@@ -15,7 +15,7 @@ export default function StackSection({ index }: { index: number }) {
           <ul className="mt-4 space-y-2">
             {gi.points.map((p, i) => (
               <motion.li key={p} initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 + i * 0.1 }} className="flex items-center gap-2 text-sm font-semibold">
-                <span className="text-emerald-400">✔</span>{p}
+                <span className="text-brand2">✔</span>{p}
               </motion.li>
             ))}
           </ul>
@@ -24,7 +24,7 @@ export default function StackSection({ index }: { index: number }) {
           {g.items.map((t, i) => (
             <motion.div key={t.name} initial={{ opacity: 0, scale: 0.6 }} whileInView={{ opacity: 1, scale: 1 }} viewport={{ once: true }}
               transition={{ delay: i * 0.08, type: "spring", stiffness: 200 }} whileHover={{ y: -8, rotate: -3, scale: 1.08 }} whileTap={{ scale: 0.9 }}
-              className="flex flex-col items-center gap-2 rounded-xl border border-line bg-bg p-4 text-center hover:border-violet-500">
+              className="flex flex-col items-center gap-2 rounded-xl border border-line bg-bg p-4 text-center hover:border-brand1">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={t.logo} alt={t.name} width={48} height={48} loading="lazy" className={`h-12 w-12 ${t.invert ? "invert" : ""}`} />
               <span className="text-sm font-semibold">{t.name}</span>

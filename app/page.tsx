@@ -14,7 +14,7 @@ export default function Home() {
           {strip.map(([i, l, v], k) => (
             <Reveal key={l} delay={k * 0.1}>
               <div className="card flex items-center gap-4 !p-4 hover:-translate-y-1">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-violet-600 to-green-500 text-2xl">{i}</span>
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand1 to-brand2 text-2xl">{i}</span>
                 <span className="min-w-0"><small className="block text-mute">{l}</small><b className="block text-sm">{v}</b></span>
               </div>
             </Reveal>
@@ -32,7 +32,7 @@ export default function Home() {
       </section>
       <section className="sec !pt-0">
         <Reveal>
-          <div className="rounded-3xl border border-line bg-gradient-to-br from-violet-600/20 via-green-500/10 to-cyan-500/20 p-8 text-center sm:p-12">
+          <div className="rounded-3xl border border-line bg-gradient-to-br from-brand1/15 via-brand2/10 to-brand3/15 p-8 text-center sm:p-12">
             <h2 className="text-2xl font-extrabold sm:text-4xl">Let&apos;s build something <span className="grad-text">amazing</span> together</h2>
             <p className="mx-auto mt-3 max-w-xl text-mute">Have a project or an idea? Get in touch and I&apos;ll help you bring it to life.</p>
             <Link href="/contact" className="btn btn-p mt-6">✉️ Contact Me</Link>

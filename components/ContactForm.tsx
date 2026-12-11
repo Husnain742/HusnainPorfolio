@@ -6,7 +6,7 @@ type Status = "idle" | "sending" | "success" | "error";
 export default function ContactForm() {
   const [f, setF] = useState({ name: "", email: "", message: "" });
   const [status, setStatus] = useState<Status>("idle");
-  const inp = "w-full rounded-xl border border-line bg-bg px-4 py-3 outline-none transition focus:border-violet-500 focus:ring-4 focus:ring-violet-500/20";
+  const inp = "w-full rounded-xl border border-line bg-bg px-4 py-3 outline-none transition focus:border-brand1 focus:ring-4 focus:ring-brand1/20";
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus("sending");
@@ -45,11 +45,11 @@ export default function ContactForm() {
       <AnimatePresence>
         {status === "success" && (
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}
-            className="rounded-xl border border-green-500/40 bg-green-500/10 p-3 text-sm text-green-400">✅ Message sent! I&apos;ll get back to you soon.</motion.p>
+            className="rounded-xl border border-emerald-600/40 bg-emerald-600/10 p-3 text-sm text-emerald-700">✅ Message sent! I&apos;ll get back to you soon.</motion.p>
         )}
         {status === "error" && (
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}
-            className="rounded-xl border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-300">
+            className="rounded-xl border border-red-600/40 bg-red-600/10 p-3 text-sm text-red-700">
             ⚠️ Couldn&apos;t send right now. Please{" "}
             <a className="underline" href={gmailLink()} target="_blank" rel="noopener noreferrer">email me directly</a> or{" "}
             <a className="underline" href={waLink()} target="_blank" rel="noopener noreferrer">message me on WhatsApp</a>.

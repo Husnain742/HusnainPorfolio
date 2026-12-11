@@ -54,7 +54,7 @@ export default function ProjectCard({ p, i }: { p: Project; i: number }) {
           )}
           {p.video && (
             <motion.a href={`https://www.youtube.com/watch?v=${p.video}`} target="_blank" rel="noopener noreferrer" whileHover={{ x: 4 }} whileTap={{ scale: 0.92 }}
-              className="text-sm font-semibold text-green-400">▶ Watch on YouTube</motion.a>
+              className="text-sm font-semibold text-brand1">▶ Watch on YouTube</motion.a>
           )}
         </div>
       </div>

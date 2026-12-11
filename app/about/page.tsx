@@ -21,13 +21,13 @@ export default function About() {
             <div className="flex flex-wrap gap-2 pt-1">
               {facts.map((f, i) => (
                 <Reveal key={f} delay={0.3 + i * 0.1} y={20}>
-                  <span className="inline-block cursor-default rounded-full border border-line bg-bg px-3 py-1.5 text-xs font-semibold text-white transition hover:-translate-y-1 hover:border-green-500">{f}</span>
+                  <span className="inline-block cursor-default rounded-full border border-line bg-bg px-3 py-1.5 text-xs font-semibold text-ink transition hover:-translate-y-1 hover:border-brand2">{f}</span>
                 </Reveal>
               ))}
             </div>
             <div className="grid grid-cols-3 gap-3 pt-3 text-center">
               {stats.map(s => (
-                <div key={s.label} className="rounded-xl border border-line bg-bg p-3 transition hover:-translate-y-1 hover:border-violet-500">
+                <div key={s.label} className="rounded-xl border border-line bg-bg p-3 transition hover:-translate-y-1 hover:border-brand1">
                   <div className="grad-text text-3xl font-extrabold"><Counter to={s.to} decimals={s.decimals} suffix={s.suffix} /></div>
                   <div className="text-xs">{s.label}</div>
                 </div>

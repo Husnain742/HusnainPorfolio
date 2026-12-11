@@ -18,11 +18,11 @@ export default function ContactCards() {
         <div key={i.label} className="relative">
           <a href={i.href} target={i.ext ? "_blank" : undefined} rel="noopener noreferrer"
             className="card flex items-center gap-4 !p-4 pr-20 transition hover:translate-x-2 active:scale-95">
-            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-violet-600 to-green-500 text-2xl">{i.icon}</span>
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand1 to-brand2 text-2xl">{i.icon}</span>
             <span className="min-w-0"><small className="block text-mute">{i.label} · {i.hint}</small><b className="block break-all">{i.val}</b></span>
           </a>
           <motion.button type="button" whileTap={{ scale: 0.9 }} onClick={() => copy(i.label, i.copy)}
-            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg border border-line bg-bg px-3 py-1.5 text-xs font-semibold hover:border-green-500">
+            className="absolute right-3 top-1/2 -translate-y-1/2 rounded-lg border border-line bg-bg px-3 py-1.5 text-xs font-semibold hover:border-brand2">
             {copied === i.label ? "Copied ✓" : "Copy"}
           </motion.button>
         </div>

@@ -12,7 +12,7 @@ function Pic({ e }: { e: Edu }) {
       ) : (
         <motion.div animate={{ y: [0, -8, 0] }} transition={{ repeat: Infinity, duration: 3 }} className="grid h-full place-items-center text-7xl">{e.emoji}</motion.div>
       )}
-      <span className="absolute left-3 top-3 rounded-full bg-black/50 px-3 py-1 text-xs font-bold backdrop-blur">{e.emoji} {e.level}</span>
+      <span className="absolute left-3 top-3 rounded-full bg-black/50 px-3 py-1 text-xs font-bold text-white backdrop-blur">{e.emoji} {e.level}</span>
     </div>
   );
 }
@@ -20,13 +20,13 @@ export default function Education() {
   return (
     <div className="relative space-y-10 pl-10 md:pl-14">
       <motion.div initial={{ scaleY: 0 }} whileInView={{ scaleY: 1 }} viewport={{ once: true }} transition={{ duration: 1.6, ease: "easeOut" }}
-        className="absolute bottom-2 left-[11px] top-2 w-0.5 origin-top bg-gradient-to-b from-violet-500 via-green-500 to-cyan-400" />
+        className="absolute bottom-2 left-[11px] top-2 w-0.5 origin-top bg-gradient-to-b from-brand1 via-brand2 to-brand3" />
       {education.map((e, i) => (
         <motion.div key={e.name} className="relative" initial={{ opacity: 0, x: -60 }} whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true, amount: 0.25 }} transition={{ duration: 0.7, delay: 0.1 }}>
           <motion.span initial={{ scale: 0 }} whileInView={{ scale: 1 }} viewport={{ once: true }} transition={{ type: "spring", delay: 0.3 }}
-            className="absolute -left-10 top-6 grid h-6 w-6 place-items-center rounded-full bg-bg ring-2 ring-green-500 md:-left-14">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-green-400" />
+            className="absolute -left-10 top-6 grid h-6 w-6 place-items-center rounded-full bg-bg ring-2 ring-brand2 md:-left-14">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-brand2" />
           </motion.span>
           <motion.article whileHover={{ y: -6 }} className="card group overflow-hidden !p-0 md:grid md:grid-cols-[260px_1fr]">
             <Pic e={e} />
@@ -41,7 +41,7 @@ export default function Education() {
               {e.score && (
                 <div className="h-2.5 w-full overflow-hidden rounded-full bg-bg">
                   <motion.div initial={{ width: 0 }} whileInView={{ width: `${e.score}%` }} viewport={{ once: true }} transition={{ duration: 1.5, delay: 0.6, ease: "easeOut" }}
-                    className="h-full rounded-full bg-gradient-to-r from-violet-500 via-green-500 to-cyan-400" />
+                    className="h-full rounded-full bg-gradient-to-r from-brand1 via-brand2 to-brand3" />
                 </div>
               )}
             </div>

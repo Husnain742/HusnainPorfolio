@@ -30,7 +30,7 @@ export default function Hero() {
       </motion.div>
       <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.8, delay: 0.2 }} className="order-1 flex justify-center md:order-2">
         <motion.div animate={{ y: [0, -12, 0] }} transition={{ repeat: Infinity, duration: 5, ease: "easeInOut" }} whileHover={{ scale: 1.04, rotate: -1 }}
-          className="relative aspect-[4/5] w-64 rounded-[32px] bg-gradient-to-br from-violet-500 via-green-500 to-cyan-400 p-1 shadow-2xl shadow-violet-600/40 sm:w-80">
+          className="relative aspect-[4/5] w-64 rounded-[32px] bg-gradient-to-br from-brand1 via-brand2 to-brand3 p-1 shadow-2xl shadow-brand1/40 sm:w-80">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/husnain.jpg" alt="Husnain Ali" className="h-full w-full rounded-[28px] object-cover object-top" />
         </motion.div>
