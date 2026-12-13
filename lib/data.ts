@@ -16,7 +16,7 @@ export const stack: { title: string; emoji: string; color: string; items: Tech[]
   ]},
   { title: "Database", emoji: "🗄️", color: "from-brand2 to-brand3", items: [
     { name: "MongoDB", logo: d("mongodb/mongodb-original") },
-    { name: "SQL (MySQL)", logo: d("mysql/mysql-original") },
+    { name: "SQL Server", logo: d("microsoftsqlserver/microsoftsqlserver-plain") },
   ]},
 ];
 export type Project = { title: string; desc: string; tech: string[]; link: string; video?: string; emoji: string; grad: string };
